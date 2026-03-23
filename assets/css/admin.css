@@ -1,0 +1,220 @@
+/**
+ * WP Webhook Connector — Admin Styles
+ */
+
+/* ---- Stat Cards ---- */
+.whc-stat-cards {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+.whc-stat-card {
+    background: #fff;
+    border: 1px solid #e2e4e7;
+    border-radius: 8px;
+    padding: 16px 20px;
+    min-width: 110px;
+    text-align: center;
+}
+.whc-stat-card.whc-stat-alert {
+    border-color: #dc2626;
+    background: #fef2f2;
+}
+.whc-stat-icon { display: block; font-size: 18px; margin-bottom: 4px; }
+.whc-stat-number { display: block; font-size: 26px; font-weight: 700; color: #1e3a5f; }
+.whc-stat-label { display: block; font-size: 11px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
+
+/* ---- Table Wrapper ---- */
+.whc-table-wrapper {
+    background: #fff;
+    border: 1px solid #e2e4e7;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+/* ---- Empty State ---- */
+.whc-empty-state {
+    text-align: center;
+    padding: 60px 20px;
+}
+.whc-empty-state h3 { font-size: 20px; margin-bottom: 8px; }
+.whc-empty-state p { color: #6b7280; margin-bottom: 20px; }
+
+/* ---- Badges ---- */
+.whc-badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+.whc-badge-success { background: #d1fae5; color: #065f46; }
+.whc-badge-failed { background: #fee2e2; color: #991b1b; }
+.whc-badge-pending { background: #fef3c7; color: #92400e; }
+
+.whc-trigger-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #eef2ff;
+    color: #3730a3;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.whc-code-success { color: #065f46; font-weight: 600; }
+.whc-code-error { color: #991b1b; font-weight: 600; }
+.whc-muted { color: #9ca3af; }
+
+/* ---- Toggle Button ---- */
+.whc-toggle-btn {
+    border: none;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.whc-status-active { background: #d1fae5; color: #065f46; }
+.whc-status-inactive { background: #f3f4f6; color: #6b7280; }
+
+/* ---- URL Display ---- */
+.whc-url-display { font-size: 12px; background: #f8f9fa; padding: 2px 6px; border-radius: 3px; }
+
+/* ---- Delete Link ---- */
+.whc-delete-link { color: #dc2626 !important; }
+
+/* ---- Rule Editor Layout ---- */
+.whc-editor-layout {
+    display: flex;
+    gap: 24px;
+    margin-top: 20px;
+    align-items: flex-start;
+}
+.whc-editor-main { flex: 1; min-width: 0; }
+.whc-editor-sidebar { width: 300px; flex-shrink: 0; }
+
+@media (max-width: 1200px) {
+    .whc-editor-layout { flex-direction: column; }
+    .whc-editor-sidebar { width: 100%; }
+}
+
+/* ---- Field Groups ---- */
+.whc-field-group {
+    margin-bottom: 20px;
+    background: #fff;
+    padding: 16px;
+    border: 1px solid #e2e4e7;
+    border-radius: 6px;
+}
+.whc-field-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #374151;
+}
+.whc-field-group .required { color: #dc2626; }
+
+/* ---- Headers Rows ---- */
+.whc-header-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+    align-items: center;
+}
+.whc-header-row input { flex: 1; }
+.whc-remove-header { color: #dc2626 !important; }
+
+/* ---- Payload Textarea ---- */
+textarea#payload_template {
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    tab-size: 2;
+}
+
+/* ---- Editor Actions ---- */
+.whc-editor-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 20px;
+}
+.whc-test-btn { background: #7c3aed !important; color: #fff !important; border-color: #7c3aed !important; }
+.whc-test-btn:hover { background: #6d28d9 !important; }
+
+/* ---- Test Result ---- */
+#whc-test-result {
+    margin-top: 16px;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+#whc-test-result.whc-result-success { background: #d1fae5; color: #065f46; border: 1px solid #a7f3d0; }
+#whc-test-result.whc-result-error { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+
+/* ---- Sidebar Panel ---- */
+.whc-sidebar-panel {
+    background: #fff;
+    border: 1px solid #e2e4e7;
+    border-radius: 6px;
+    padding: 16px;
+    position: sticky;
+    top: 32px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+.whc-sidebar-panel h3 { margin-top: 0; font-size: 15px; }
+.whc-sidebar-panel h4 { margin: 16px 0 8px; font-size: 13px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 1px solid #f0f0f0; padding-bottom: 4px; }
+
+/* ---- Tag Items ---- */
+.whc-tag-list { display: flex; flex-direction: column; gap: 4px; }
+.whc-tag-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+.whc-tag-item:hover { background: #eef2ff; }
+.whc-tag-item code { font-size: 11px; background: #f3f4f6; padding: 2px 6px; border-radius: 3px; }
+.whc-tag-item small { font-size: 11px; color: #9ca3af; text-align: right; max-width: 120px; }
+
+/* ---- Modal ---- */
+.whc-modal {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.whc-modal-content {
+    background: #fff;
+    border-radius: 8px;
+    width: 700px;
+    max-width: 90vw;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+.whc-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e2e4e7;
+}
+.whc-modal-header h3 { margin: 0; }
+.whc-modal-close { background: none; border: none; font-size: 24px; cursor: pointer; color: #6b7280; }
+.whc-modal-body { padding: 20px; }
+.whc-modal-body pre {
+    background: #1e293b;
+    color: #e2e8f0;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 12px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+    max-height: 200px;
+}
+.whc-modal-body h4 { margin: 16px 0 8px; font-size: 13px; }
+.whc-modal-body h4:first-child { margin-top: 0; }
